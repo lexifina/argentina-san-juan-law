@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/san-juan/acts",
+ "path": "argentina/san-juan/acts",
+ "acts": 630,
+ "future_branch": "futuro",
+ "publisher": "Digesto Jurídico de San Juan (digestosanjuan.gob.ar)",
+ "name": "San Juan",
+ "code": "AR-J",
+ "language": "es",
+ "coverage": "630 acts, 630 dated versions from 2011-05-12 to 2026-10-03; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2011-05-12",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Digesto Jurídico de San Juan (digestosanjuan.gob.ar).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
